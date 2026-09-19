@@ -33,7 +33,7 @@ probe, ambient-light sensing over D-Bus, password login.
 |---|---|
 | Display — 2560×1600 AMOLED, DSI + DSC | ✅ works; a cold-boot revive service runs automatically |
 | Touchscreen | ✅ works, including double-tap-to-wake |
-| S Pen digitizer | ⚠️ detected, but input behaves erratically |
+| S Pen digitizer | ✅ works |
 | Fingerprint — under-display EgisTec EL721 | 📋 in progress — Linux half and the secure processor boot, but nothing loads the driver at boot and the TEE still reports `KEYMASTER_NOT_CONFIGURED` |
 | Wi-Fi — QCA6490 / ath11k | ✅ works, including 5 GHz RX and cold start |
 | Bluetooth | ✅ works; needs one extra reboot after flashing a boot bundle |
