@@ -65,10 +65,6 @@ full history of each numbered issue.
       patch. Put the control on the standard `charge_types` API rather than a
       device-private knob.
 
-- [ ] **S Pen input is erratic.** The digitizer is detected and works, but input
-      quality is poor. Palm rejection (issue 2) is already fixed; this is
-      separate.
-
 - [ ] **Mount the Android `/vendor` (`super`) partition.** Needs a
       `make-dynpart-mappings` equivalent for Fedora. Requirements:
       `dm-linear` mapping of `super`'s dynamic partitions, `vendor` (erofs)
