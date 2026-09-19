@@ -93,11 +93,6 @@ real kernel diagnostics are evicted within seconds**, which silently invalidates
 `dmesg`-based debugging on this tablet. It is pre-existing and not caused by
 loading out-of-tree modules.
 
-### S Pen digitizer input is erratic
-
-The digitizer is detected and works, but input behaves erratically. Palm
-rejection (issue 2) is fixed; this is a separate input-quality problem.
-
 ### `/vendor` — the Android `super` partition is not mounted
 
 The working system needs the Android partitions at runtime, not just at
