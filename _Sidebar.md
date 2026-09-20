@@ -6,3 +6,4 @@
 - [TODO](TODO)
 - [Porting Guide](Porting-Guide)
 - [Hardware Notes](Hardware-Notes)
+- [Device Controls](Device-Controls)
